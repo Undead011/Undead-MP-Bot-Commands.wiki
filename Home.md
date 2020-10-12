@@ -1,4 +1,4 @@
-#Key
+# Key
 
 <> Required
 
@@ -6,7 +6,7 @@
 
 # **All Bot Commands**
 
-* Tickets
+# **Tickets**
 **new **Create a new support ticket channel
 
 **close** Close a support ticket channel
@@ -27,7 +27,7 @@
 
 **notice** Display a please reply notice in a support ticket
 
-**# Giveaways**
+# ** Giveaways**
 
 **gcreate <time> <winners ammount> <prize>** Start a giveaway
 
@@ -37,7 +37,7 @@
 
 **gend <msgID>** End a giveaway
 
-**# Economy**
+# ** Economy**
 
 **work <jobTitle>** Work and get paid
 
@@ -45,7 +45,7 @@
 
 **balance** Check how much money you have
 
-**# Moderation**
+# ** Moderation**
 
 **addrole <user> <role>** Add a role to a user
 
@@ -71,7 +71,7 @@
 
 **warn <user> <reason>** Warn a rulebreaker
 
-**# Fun**
+# ** Fun**
 
 **ping** Pong!
 
@@ -97,18 +97,18 @@
 
 **xmas **Christmas countdown
 
-**# Invite Manager**
+# ** Invite Manager**
 
 **invites [user]** Check how many invites you have
 
-**# Levels**
+# ** Levels**
 
 **level [user]** Check your current level
 
 **leaderboard** Get the top 10 point scorers
 
 
-**# Utilities**
+# ** Utilities**
 
 
 **setup** Setup the bot with everything it needs
@@ -155,7 +155,7 @@
 
 **verify** Verify yourself if you have verification system on
 
-**# Music**
+# ** Music**
 
 **play <youtube link>** Play any song from youtube
 

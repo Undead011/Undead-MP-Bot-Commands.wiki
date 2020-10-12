@@ -1,14 +1,10 @@
 #Key
+
 <> Required
 
 [] Optional
 
-***
-**#All Bot Commands**
-
-<> = Required
-
-[] = Optional
+# **All Bot Commands**
 
 * Tickets
 **new **Create a new support ticket channel

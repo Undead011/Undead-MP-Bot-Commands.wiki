@@ -5,7 +5,9 @@
 
 ***
 **#All Bot Commands**
+
 <> = Required
+
 [] = Optional
 
 * Tickets

@@ -1,10 +1,10 @@
-Key
+#Key
 <> Required
 
 [] Optional
 
 ***
-**# All Bot Commands**
+**#All Bot Commands**
 <> = Required
 [] = Optional
 

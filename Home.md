@@ -83,7 +83,7 @@
 
 **numbergen**Generate a random number from 1-100
 
-**rate <item>**Rate something out of ten
+**rate<item>**Rate something out of ten
 
 **roll**Roll a die
 

@@ -9,156 +9,156 @@
 # **Tickets**
 **new **Create a new support ticket channel
 
-**close** Close a support ticket channel
+**close**Close a support ticket channel
 
-**forceclose** Forceably close a ticket
+**forceclose**Forceably close a ticket
 
-**delete** Delete a ticket
+**delete**Delete a ticket
 
-**forcedelete** Forcibly delete a ticket
+**forcedelete**Forcibly delete a ticket
 
-**lower** Lower a support ticket to the whole team
+**lower**Lower a support ticket to the whole team
 
-**raise** Raise a support ticket to the management team only
+**raise**Raise a support ticket to the management team only
 
-**remove <user>** Remove a user from a ticket
+**remove <user>**Remove a user from a ticket
 
-**add <user>** Add a user to a support ticket
+**add <user>**Add a user to a support ticket
 
-**notice** Display a please reply notice in a support ticket
+**notice**Display a please reply notice in a support ticket
 
-# ** Giveaways**
+# **Giveaways**
 
-**gcreate <time> <winners ammount> <prize>** Start a giveaway
+**gcreate <time> <winners ammount> <prize>**Start a giveaway
 
-**gdelete <msgID>** Delete a giveaway
+**gdelete <msgID>**Delete a giveaway
 
-**greroll <msgID>** Redraw a giveaway
+**greroll <msgID>**Redraw a giveaway
 
-**gend <msgID>** End a giveaway
+**gend <msgID>**End a giveaway
 
-# ** Economy**
+# **Economy**
 
-**work <jobTitle>** Work and get paid
+**work <jobTitle>**Work and get paid
 
-**top** See economy leaderboard
+**top**See economy leaderboard
 
-**balance** Check how much money you have
+**balance**Check how much money you have
 
-# ** Moderation**
+# **Moderation**
 
-**addrole <user> <role>** Add a role to a user
+**addrole <user> <role>**Add a role to a user
 
-**removerole <user> <role>** Remove a role from a user
+**removerole <user> <role>**Remove a role from a user
 
-**kick <user> <reason>** Kick a user from the server
+**kick <user> <reason>**Kick a user from the server
 
-**ban <user> <reason>** Ban a user from the server
+**ban <user> <reason>**Ban a user from the server
 
-**mute <user> <reason>** Mute a user in the server
+**mute <user> <reason>**Mute a user in the server
 
-**lockdown** Lockdown a channel
+**lockdown**Lockdown a channel
 
-**clear <number_of_messages> [user]** Clear messages sent from a certain user
+**clear <number_of_messages> [user]**Clear messages sent from a certain user
 
-**slowmode <time>** Set a channels slowmode
+**slowmode <time>**Set a channels slowmode
 
-**tempmute <user> <time> <reason>** Mute a user in the server
+**tempmute <user> <time> <reason>**Mute a user in the server
 
-**unban** Unban a user from the server
+**unban**Unban a user from the server
 
-**unmute <user>** Unmute a muted user
+**unmute <user>**Unmute a muted user
 
-**warn <user> <reason>** Warn a rulebreaker
+**warn <user> <reason>**Warn a rulebreaker
 
-# ** Fun**
+# **Fun**
 
-**ping** Pong!
+**ping**Pong!
 
-**flip** Flip a coin
+**flip**Flip a coin
 
-**joke** Show a random joke
+**joke**Show a random joke
 
-**meme** Display a random meme
+**meme**Display a random meme
 
-**numbergen** Generate a random number from 1-100
+**numbergen**Generate a random number from 1-100
 
-**rate <item>** Rate something out of ten
+**rate <item>**Rate something out of ten
 
-**roll** Roll a die
+**roll**Roll a die
 
-**rps <rock|paper|scissors>** Play rock, paper, scissors with the bot
+**rps <rock|paper|scissors>**Play rock, paper, scissors with the bot
 
-**slap <user>** Slap another user
+**slap <user>**Slap another user
 
-**hug <user>** Hug another user
+**hug <user>**Hug another user
 
-**8ball** Tell the future
+**8ball**Tell the future
 
 **xmas **Christmas countdown
 
-# ** Invite Manager**
+# **Invite Manager**
 
-**invites [user]** Check how many invites you have
+**invites [user]**Check how many invites you have
 
-# ** Levels**
+# **Levels**
 
-**level [user]** Check your current level
+**level [user]**Check your current level
 
-**leaderboard** Get the top 10 point scorers
-
-
-# ** Utilities**
+**leaderboard**Get the top 10 point scorers
 
 
-**setup** Setup the bot with everything it needs
+# **Utilities**
 
-**announce** Create a server announcement
 
-**help** Show a help message with all commands
+**setup**Setup the bot with everything it needs
 
-**lmgtfy <search>** Let me google that for you
+**announce**Create a server announcement
 
-**bot** Find out more about UDB
+**help**Show a help message with all commands
 
-**botlinks** Get quick links for UDB
+**lmgtfy <search>**Let me google that for you
+
+**bot**Find out more about UDB
+
+**botlinks**Get quick links for UDB
 
 **bugreport <bug> **Report a bug to the server owner
 
-**channelinfo <channel>** Get information on a channel
+**channelinfo <channel>**Get information on a channel
 
-**latency** Check the bots latency
+**latency**Check the bots latency
 
-**links** Show website/forum links
+**links**Show website/forum links
 
-**poll <topic>** Create a community poll
+**poll <topic>**Create a community poll
 
-**suggest <suggestion>** Make a server suggestion
+**suggest <suggestion>**Make a server suggestion
 
-**report <user> <reason>** Report another user
+**report <user> <reason>**Report another user
 
-**roleinfo <role>** Get information on a role
+**roleinfo <role>**Get information on a role
 
-**serverinfo** Get information about the server
+**serverinfo**Get information about the server
 
-**userinfo <user>** Get information about a user
+**userinfo <user>**Get information about a user
 
-**social** Display your servers social media links
+**social**Display your servers social media links
 
-**speak** Say a message from the bot (as an message)
+**speak**Say a message from the bot (as an message)
 
-**say** Say a message from the bot (as an desc embed)
+**say**Say a message from the bot (as an desc embed)
 
-**shout** Say a message from the bot (as an title embed)
+**shout**Say a message from the bot (as an title embed)
 
-**weather <location>** Get the weather forecast for a location
+**weather <location>**Get the weather forecast for a location
 
-**verify** Verify yourself if you have verification system on
+**verify**Verify yourself if you have verification system on
 
-# ** Music**
+# **Music**
 
-**play <youtube link>** Play any song from youtube
+**play <youtube link>**Play any song from youtube
 
-**skip** Skip the current song
+**skip**Skip the current song
 
-**stop** Stop the music session
+**stop**Stop the music session
